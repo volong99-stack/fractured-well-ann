@@ -1,0 +1,13 @@
+record,source_figure,axis_convention,time_origin_px,px_per_decade_time,vertical_reference_px,pressure_reference,vertical_increment,px_per_increment,uncertainty_px,tilt_vertical_px_per_x_px
+nru905,Doublet_Fig3,semilog_absolute_subtract_173.3,720,170.2,815,0,500,113.3,3,0
+nru2703,Doublet_Fig9,semilog_absolute_subtract_264.6,683.1,171,921,0,500,113.6,4,0
+gas_case1,Practical_Fig9,loglog_xorigin_at_0.1hr,363,182,377,1000000,decade,132,2.5,0
+gas_case2,Practical_Fig14,loglog_xorigin_at_0.01hr,226,170.8,416,1000000,decade,130.4,2,0
+shunbei,Escobar_Fig11,loglog_xorigin_at_0.0001hr,72.4,122,399.7,1,decade,130.5,3,0
+emmons207,Prachumchon_Fig4.21,loglog_xorigin_at_1hr,614.8,104.2,476.5,1,decade,105.2,1.75,0
+nru3294,Banthia_Fig10,absolute_liquid_falloff_4548.48,82,156.8,181.5,4500,50,73.6,2,0.009
+swg203,Banthia_Fig15,absolute_liquid_falloff_2334.1,271.8,91.9,137.6,2000,200,57.6,1.75,0.003
+ep2104,Banthia_Fig20,absolute_liquid_falloff_2709.69,181.8,104.2,172,2700,50,65.4,1.75,0.014
+swg5408,Banthia_Fig25,absolute_liquid_falloff_2518.1,322.6,117.2,170.8,2200,200,73,2,0.006
+ep1206,Banthia_Fig30,absolute_liquid_falloff_2366.6,304.2,115,191.7,2340,20,72.3,1.5,0.009
+ep2403,Banthia_Fig42,loglog_xorigin_at_1hr,285.8,86.5,191.8,1,decade,86.4,1.8,0.008
