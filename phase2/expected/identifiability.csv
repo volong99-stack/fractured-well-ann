@@ -1,0 +1,4 @@
+group,F1,F2,partner1,partner2,max_abs_log_pressure_gap
+2,1,64,0.0625,256,4.44089209850063e-16
+3,1,64,64,512,0
+5,1,64,NaN,NaN,0
