@@ -38,4 +38,4 @@ Use time_basis=elapsed_hours for physical field inputs; source-specific gas_pseu
 4. The final line reports PASS. In field_counts.csv expect 7 nominated, 6 eligible, 1 issued, 0 correct regimes, 1 within-twofold FCD and 0 jointly correct. Well A's early segment is excluded. Its next two segments abstain; Well C's whole interval and late segment both abstain. More detailed expected outputs and evidentiary limitations are in REVIEW.md.
 5. The first prospective result is the filed record. Replaying it verifies reproducibility. It does not increase the independent validation sample. Any additional independent review is dated and placed in reviews/ with its examined manifest digest.
 
-The article is in paper/Manuscript.pdf and the complete field report is in results/field_report.md. Repository name and distribution license are awaiting the author's decisions.
+The article is in paper/Manuscript.pdf and the complete field report is in results/field_report.md. Published by the author at github.com/volong99-stack/fractured-well-ann; licensing is described in LICENSING.md.
