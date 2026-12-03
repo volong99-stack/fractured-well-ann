@@ -1,0 +1,17 @@
+candidate,url,decision,reason
+Emmons 207,https://doi.org/10.2118/27685-MS,retained,One physical well. Prachumchon Fig 4.21 and Table 4.6 give data and fit; Banthia p5 supplies the independent pressure radial interval above 20 h.
+Emmons 207 alternative solvers,https://blasingame.engr.tamu.edu/0_TAB_Grad/TAB_Grad_Thesis_Archive/MS_014_PRACHUMCHON_Sompong_TAMU_Thesis_%28Dec_1996%29.pdf,duplicate,Four solutions on one source series. Direct inspection of Table 4.6 distinguishes FCD 999.9 from storage coefficient 0.01364.
+North Robertson 3294,https://doi.org/10.2118/27685-MS,retained,Distinct completion from 905/2703. Shared Clearfork field with development. Fig 10 and p7 pressure radial >250 h.
+Southwest Garza 203,https://doi.org/10.2118/27685-MS,retained,Fig 15 and pp7-8; pressure radial >10 h. Numeric FCD 5 is a reported finite-conductivity match.
+East Penwell 2104,https://doi.org/10.2118/27685-MS,retained,Fig 20 pp8-9; pressure radial >20 h; pressure noise visible.
+Southwest Garza 5408,https://doi.org/10.2118/27685-MS,retained,Fig 25 pp9-10; prespecified published pressure semilog region 2-12 h before interference.
+East Penwell 1206,https://doi.org/10.2118/27685-MS,retained,Fig 30 pp10-11; reported semilog interval 0.4-2.5 h before strong interference.
+East Penwell 2403 August bottomhole,https://doi.org/10.2118/27685-MS,retained,Fig 42 p12; use stricter joint semilog interval >20 h. August bottomhole and July surface are one well.
+East Penwell 2403 July surface,https://doi.org/10.2118/27685-MS,within_well_duplicate,Separate acquisition from same well. Prefer August bottomhole for the single nominated assessment; July features reported interference.
+Perth Basin West Australian gas well,https://espace.curtin.edu.au/handle/20.500.11937/1559,conversion_incomplete,Observed gas pressure diagnostic and fitted 55 ft half-length found. A matched rate history and full gas/time normalization for the same trace could not be verified.
+WRC Part B Fig 2.60,https://www.wrc.org.za/wp-content/uploads/mdocs/1116_1_021.pdf,field_provenance_fails,Manual calls it a field example. The attributed primary paper explicitly describes its examples as synthetic. Do not count it.
+Cinco-Ley et al 1978 drawdowns,https://doi.org/10.2118/6014-PA,synthetic,Primary text explicitly says the presented drawdown examples are synthetic.
+Egypt Abu Roash G,https://doi.org/10.1007/s13202-012-0038-6,no_matched_buildup,Production and stimulation/model comparison; no matched new transient-pressure series with the required interpretation established.
+EPA injection falloff training,https://www.epa.gov/sites/default/files/documents/characterizingmechanicalandflowpropertiesusinginjectionfallofftests.pdf,incomplete,Actual casing pressure and rate are shown but no matched independent single-fracture conversion and interpretation established for an additional well.
+UAE variable rate application,https://www.jstage.jst.go.jp/article/jpi1958/44/1/44_1_1/_pdf,unverified,Variable-rate test treatment. No independently identified and scaled equivalent constant-rate field instance verified.
+STACK Meramec W2,https://doi.org/10.3390/en14206747,scope,Staged horizontal fracture closure/DFIT; no single vertical-well pressure interpretation on the required convention.

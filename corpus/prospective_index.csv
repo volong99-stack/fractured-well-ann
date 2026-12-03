@@ -1,0 +1,8 @@
+record,well,folder,part,source_class,source_fcd,grading
+emmons207,Emmons207,prospective,prospective,4,999.9,published_fit_high_conductivity_limit
+nru3294,NRU3294,prospective,prospective,4,NaN,type_curve_high_conductivity_limit
+swg203,SWG203,prospective,prospective,4,5,identified_finite_conductivity
+ep2104,EP2104,prospective,prospective,4,NaN,type_curve_high_conductivity_limit
+swg5408,SWG5408,prospective,prospective,4,NaN,type_curve_high_conductivity_limit
+ep1206,EP1206,prospective,prospective,4,NaN,type_curve_high_conductivity_limit
+ep2403,EP2403,prospective,prospective,4,NaN,type_curve_high_conductivity_limit

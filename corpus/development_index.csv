@@ -1,0 +1,12 @@
+record,well,folder,part,source_class,source_fcd,grading
+cinco_well_a_storage,Cinco_A,design,design_noise,3,15.9,negative_control
+cinco_well_a_bilinear,Cinco_A,design,design_seen,1,15.9,external_reference
+cinco_well_a_transition,Cinco_A,design,design_seen,0,15.9,mixed
+cinco_well_c,Cinco_C,design,design_seen,0,6.28318530718,mixed
+cinco_well_c_late_semilog,Cinco_C,design,design_seen,4,6.28318530718,external_reference
+lee_gringarten,Lee_Gringarten,design,design_seen,0,NaN,xf_only
+nru905,NRU905,development,development,0,NaN,mixed_storage_transition_assumed_fcd
+nru2703,NRU2703,development,development,0,NaN,mixed_storage_transition_assumed_fcd
+gas_case1,Gas_case_1,development,development,0,NaN,unverified_pseudotime_normalization
+gas_case2,Gas_case_2,development,development,0,11.9,mixed_bilinear_linear_no_separate_breakpoint
+shunbei,Wei_field,development,development,0,NaN,dual_porosity_biradial

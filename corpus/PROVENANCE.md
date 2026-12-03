@@ -1,0 +1,33 @@
+# Field observations, properties and reference conventions
+
+**A well is the independent unit.** An input CSV contains measurements or numerical readings of plotted measurements, never the source regime or numeric FCD target. Grading keys live in separate index CSVs. No published source image or article is redistributed here. The provided plots are newly drawn from numerical pressure observations.
+
+## Units and screening
+
+For elapsed time in hours, tD = beta k t/(phi mu ct xf²). Standard liquid pressure change gives pD = k h deltaP/(141.2 q B mu). For a reported gas pseudopressure rise use pD = k h deltaM/(1424 q T). The property files give every factor, or give both explicitly documented source-derived scale factors. Permeability is in md, h and xf in feet, liquid rate in STB/d, gas in Mscf/d, B in rb/STB, temperature in degrees Rankine and mu in cp. Physical properties inherited from a published match, particularly k and xf, make the benchmark conditional on that match. A limiting type-curve conductivity is flagged in the index.
+
+On the native positive series, leave each interior log-pressure out and interpolate between its neighbors in log time. Divide each residual by sqrt(1+w²+(1-w)²), where w is the local time weight. Take the largest of residual RMS, 1.4826 times the residual MAD, and the RMS of the per-point reading allowances. This is an effective pressure scatter at the resolution of the publication. A log-pressure error of 0.02 dex is multiplicative. No synthetic noise was added to field tests. Interpolate to 50 points only after screening. Reading a trace that contains coalesced marks may hide original gauge noise; thinning printed data and reading the center of a band do not recover the original gauge file.
+
+## Development source cross-checks
+
+- Cinco-Ley A: SPE-7490-PA, Table 2 and Figs. 16–17, seven early storage, eight bilinear, 28 transition observations. The same 43 observations appear twice in the paper. The digitization counts them once. Gas k 0.025, h 118, q 7350, T 690, mu 0.0252, phi 0.10, ct 0.000129, xf 373. The source scaling uses these factors. The physical well radius is unreported and unused in that half-length conversion. Cinco-Ley C: Table 4, Figs. 20–21, 32 observations with six in the late semilog period. Its physical-mode file gives every physical input, including radius 0.25 ft. https://doi.org/10.2118/7490-PA
+- Lee/Gringarten: *Well Testing* (1982), Example 4.3, Table 4.4. All 19 printed rows are retained, with 18 positive time-pressure pairs. k 4.5, h 230, q 2750, B 1.76, mu 0.23, phi 0.30, ct 0.000030, xf 59.7; beta 0.000264. No quantitative FCD truth is assigned. https://uomosul.edu.iq/petroleumengineering/wp-content/uploads/sites/10/2025/05/Lee-John-Well-Testing.pdf
+- North Robertson 905/2703: Doublet et al., SPE-35161-MS, Figs. 3/9 semilog pressure markers and Figs. 7/13 final fractured models, reservoir properties p4. Baselines are 173.3 and 264.6 psia. Use **test thickness 150 ft** shown in each figure. Both cases set the 1000 conductivity stem. Surface/memory results for each physical gauge series count once. https://doi.org/10.2118/35161-MS
+- Practical Well Test Analysis of a Hydraulically Fractured Low Permeability Gas Reservoir: Table 2 and Fig. 9 give gas case 1 in reported pseudotime; Table 3 buildup column and Fig. 14 give case 2 in elapsed hours. Gas rates 6.696 and 9.470 MMscf/d were converted to 6696 and 9470 Mscf/d. Field temperatures 285 and 300 °F were converted using +459.67. Case 2 reports FCD 11.9 and xf 206 ft. The references describe bilinear and linear periods without a numerical boundary for the whole figure. https://doi.org/10.1016/S1018-3639(18)30855-9
+- Wei/Escobar case: Escobar et al., Fig. 11 shows blue measured pressure and red derivative; Tables 1 and 2 give the source scaling. The field column uses h 65.62, q 377, B 1.144, mu 2.242, phi 0.1, ct 1.21e-6, xf 215.511 and the authors' evaluated k 11.6. Bi-radial flow in a dual-porosity formation is outside the five-class model. The working filename shunbei is an identifier; geographic identity is unverified in this reanalysis. https://doi.org/10.1007/s13202-021-01228-9
+
+## Prospective source cross-checks
+
+Banthia, Meyer and Blasingame, SPE-27685-MS, provide case-specific pressure observations and water-injection properties in field units. Each nominated interval follows their pressure interpretation for that well. For Emmons the recorded numerical series is a separate reproduction in Prachumchon (1996), Fig. 4.21, with parameters from Table 4.6. The table labels **fracture conductivity 999.9** and **fracture storage 0.01364**. Some machine transcriptions reverse their roles. The other five high-conductivity type-curve matches were treated as limiting values. For SWG203 the authors explicitly select FCD 5. The source's raw-pressure semilog intervals give a common class, code 4. The papers describe a single-vertical-fracture interpretation. They include confined waterflood settings and interference outside some nominated intervals. Sources: https://doi.org/10.2118/27685-MS and https://blasingame.engr.tamu.edu/0_TAB_Grad/TAB_Grad_Thesis_Archive/MS_014_PRACHUMCHON_Sompong_TAMU_Thesis_%28Dec_1996%29.pdf
+
+| Well | Independent locator and nominated interval | Scale or interpretation choice |
+|---|---|---|
+| Emmons 207 | Prachumchon Fig. 4.21 raw pressure circles; Banthia p5, >20 h | Water k 14.62, xf 307.7. Source optimized limiting FCD 999.9. |
+| NRU3294 | Banthia Fig. 10, p7, >250 h | Matched k 0.1483, xf 98.20. Narrative preliminary semilog k 0.1438. Shared field with development NRU wells. |
+| SWG203 | Fig. 15 and p8, >10 h | k 0.7727, xf 41.78, FCD 5. Published pressure and the averaged pressure integral have different radial thresholds. |
+| EP2104 | Fig. 20, p9, >20 h | k 5.21, xf 241.28; observed pressure falloff contains some scatter. |
+| SWG5408 | Fig. 25, pp9–10, 2–12 h | k 1.01, xf 29.30; pressure and integral intervals are different. |
+| EP1206 | Fig. 30, pp10–11, 0.4–2.5 h | k 20.3, xf 42.35; earlier interval precedes significant interference. |
+| EP2403 | Fig. 42, p12, August bottomhole, >20 h | k 12.46, xf 66.84; the July surface series is the same well. |
+
+Pixel coordinates refer to figures rendered in the documented crop. Reading allowances, semilog origins and axis slope are in sources/digitization.csv. On axes with connected or merged measured markers, readings sample the printed band at the saved abscissae. Interpret their uncertainties as publication-level. search_development.csv and search_prospective.csv track sources and screened comparators. The independent verification driver uses the native readings instead of digitizing a PDF again.
